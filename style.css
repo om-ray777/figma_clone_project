@@ -1,0 +1,206 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+.headarea {
+    background: #BED1B6;
+}
+
+.navarea {
+    opacity: 70%;
+    background: #BED1B6;
+
+}
+
+.rightlogo {
+    padding-top: 20px;
+}
+
+.navbar-nav {
+    gap: 35px;
+}
+
+.imagearea {
+    background: url('upperimage.png') no-repeat center;
+    height: 720px;
+}
+
+.imagetextpart {
+    color: white;
+    justify-content: center;
+}
+
+.imagetextpart h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    line-height: 60px;
+
+}
+
+.imagetextpart p {
+    display: flex;
+    justify-content: center;
+    color: white;
+
+}
+
+.btnarea {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnarea button {
+    padding: 6px 18px;
+    border-radius: 5px;
+    background: #014B40;
+    color: white;
+    border: none;
+    text-align: center;
+}
+
+.btnarea h5 {
+    margin: 0;
+}
+
+.btnarea h5 a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.featuredarea {
+    padding: 90px 0;
+}
+
+.featuredimage img {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.featuredtext {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 60px;
+}
+
+.featuredtext h4 {
+    margin: 0;
+}
+
+.featuredtext p {
+    text-align: right;
+    margin: 0;
+}
+
+.searcharea {
+    background: url('searchimage.png');
+    height: 230px;
+    padding: 85px 0;
+}
+
+.searcharea1 input {
+    width: 70%;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.searcharea1 i {
+    font-size: 25px;
+    color: #014B40;
+    padding: 16px 16px;
+    background: white;
+    border-radius: 5px;
+}
+
+.colorfularea {
+    padding: 65px 0;
+}
+
+.colourfulimage img{
+    width: 100%;
+    margin: 20px 0;
+}
+
+.standsarea{
+    margin-bottom: 100px;
+}
+
+.standsimage img{
+    width: 100%;
+    margin: 20px 0;
+}
+
+.shippingarea{
+    background: url('shipping.png') no-repeat center;
+    height: 400px;
+    padding: 40px 0;
+}
+
+.shippingareatext{
+    text-align: center;
+    color: white;
+}
+
+.footerarea{
+    background: #014B40;
+    width: 100%;
+    margin-top: 100px;
+    padding: 100px 0;
+    color: white;
+}
+
+.footerarea1 {
+    color: white;
+}
+
+.footerarea1 img{
+    margin: 25px 0;
+}
+
+.newstext{
+    color: white;
+}
+
+.newstext input{
+    width: 100%;
+    background: #014B40;
+    padding: 5px 0;
+    border-radius: 10px;
+}
+
+.footerarea2{
+    margin-top: 35px;
+}
+
+.footerarea3{
+    margin-top: 35px;
+}
+
+.footerarea4{
+    margin-top: 35px;
+}
+
+.footerarea5{
+    background: #2C6B62;
+    padding: 15px 0;
+    border-radius: 10px;
+}
+
+.footerarea5 i{
+    font-size: 30px;
+    margin-left: 10px;
+    gap: 10px;
+    
+}
+
